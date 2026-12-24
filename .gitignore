@@ -23,3 +23,5 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 public/assets/video/intake-aromatech.mp4
+.vercel
+.env*
