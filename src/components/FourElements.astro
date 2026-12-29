@@ -1,0 +1,263 @@
+<!-- ═══ Four Elements of InTake Energy + Water ═══ -->
+<section class="elements" id="four-elements">
+  <div class="elements__bg"></div>
+  <div class="elements__overlay"></div>
+  <div class="elements__content container">
+
+    <div class="elements__header fade-in">
+      <h2 class="elements__surtitle">THE FOUR ELEMENTS OF</h2>
+      <h3 class="elements__title">INTAKE ENERGY + WATER</h3>
+      <div class="elements__divider"></div>
+    </div>
+
+    <div class="elements__grid">
+
+      <!-- 01 REFLECTION -->
+      <div class="elements__card fade-in-up">
+        <span class="elements__number">01</span>
+        <div class="elements__image-wrap">
+          <img src="/assets/products/intake-reflection-blueberry-ice-sport.jpg" alt="InTake Reflection — Blueberry Ice Sport Edition" class="elements__image">
+        </div>
+        <h4 class="elements__name">InTake REFLECTION</h4>
+        <p class="elements__subtitle">Signature Mirrored Can &amp; Sport Edition</p>
+        <p class="elements__desc">An expression of individuality and identity, designed to fuel an active and athletic lifestyle. Our signature mirrored can reflects the most important element of our brand&nbsp;&mdash; YOU.</p>
+        <p class="elements__tagline">Energy That Reflects You.&trade;</p>
+      </div>
+
+      <!-- 02 WHITE LABELS -->
+      <div class="elements__card fade-in-up">
+        <span class="elements__number">02</span>
+        <div class="elements__image-wrap">
+          <img src="/assets/products/intake-rescue-raspberry-aid-white-label.jpg" alt="InTake Rescue Raspberry Aid — White Label Program Activation" class="elements__image">
+        </div>
+        <h4 class="elements__name">InTake WHITE LABELS</h4>
+        <p class="elements__subtitle">Program Activations</p>
+        <p class="elements__desc">A signature white canvas for customized brand expressions, strategic partnerships, awareness campaigns and meaningful community engagement.</p>
+        <p class="elements__tagline">Creating Connections. Inspiring Impact.</p>
+      </div>
+
+      <!-- 03 THEMES -->
+      <div class="elements__card fade-in-up">
+        <span class="elements__number">03</span>
+        <div class="elements__image-wrap">
+          <img src="/assets/products/intake-paris-apricot-elderflower-theme.jpg" alt="InTake Paris Apricot Elderflower — Theme Collection" class="elements__image">
+        </div>
+        <h4 class="elements__name">InTake THEMES</h4>
+        <p class="elements__subtitle">Declarations</p>
+        <p class="elements__desc">A collection of distinctive beverage designs that celebrate cultural identity, global destinations, national pride, flags and holidays.</p>
+        <p class="elements__tagline">A Declaration of Identity, Culture and Pride.</p>
+      </div>
+
+    </div>
+
+    <!-- SPARKLING (no can image yet) -->
+    <div class="elements__sparkling fade-in-up">
+      <span class="elements__number elements__number--center">04</span>
+      <h4 class="elements__name">InTake SPARKLING</h4>
+      <p class="elements__subtitle">Mocktail Product Line</p>
+      <p class="elements__desc elements__desc--wide">A sparkling expression of every InTake flavor, designed to deliver a premium, non-alcoholic beverage experience while promoting responsible drinking and embracing the freedom of choice.</p>
+      <p class="elements__tagline">Elevating the Art of Non-Alcoholic Drinking.</p>
+    </div>
+
+    <div class="elements__footer fade-in">
+      <div class="elements__divider"></div>
+      <p class="elements__pillars">REFLECTION &bull; WHITE LABELS &bull; THEMES &bull; SPARKLING</p>
+      <p class="elements__promise">FOUR ELEMENTS. ONE GLOBAL IDENTITY.</p>
+      <p class="elements__motto">InTake is more than a collection of products &mdash; it&rsquo;s the promise of progress.</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.elements {
+  position: relative;
+  overflow: hidden;
+  padding: 6rem 0 4rem;
+}
+.elements__bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('/assets/textures/water-texture.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+@supports (-webkit-touch-callout: none) {
+  .elements__bg { background-attachment: scroll; }
+}
+.elements__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 10, 25, 0.92) 0%, rgba(10, 20, 45, 0.88) 100%);
+}
+.elements__content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Header */
+.elements__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.elements__surtitle {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 400;
+  color: #489FB4;
+  letter-spacing: 6px;
+  margin-bottom: 0.5rem;
+}
+.elements__title {
+  font-family: var(--font-heading);
+  font-size: 56px;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 4px;
+}
+.elements__divider {
+  width: 90px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 2rem auto;
+}
+
+/* Grid */
+.elements__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Cards */
+.elements__card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  transition: background 0.3s;
+}
+.elements__card:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+.elements__number {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  font-weight: 400;
+  color: rgba(72, 159, 180, 0.3);
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 1rem;
+}
+.elements__number--center {
+  text-align: center;
+}
+.elements__image-wrap {
+  margin: 0 auto 1.5rem;
+  max-width: 320px;
+}
+.elements__image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+.elements__name {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 3px;
+  margin-bottom: 0.25rem;
+}
+.elements__subtitle {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 400;
+  color: #489FB4;
+  letter-spacing: 4px;
+  margin-bottom: 1rem;
+}
+.elements__desc {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+.elements__desc--wide {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+}
+.elements__tagline {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  font-style: italic;
+  color: #489FB4;
+  letter-spacing: 0.5px;
+}
+
+/* Sparkling (centered, no image) */
+.elements__sparkling {
+  text-align: center;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+/* Footer */
+.elements__footer {
+  text-align: center;
+}
+.elements__pillars {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--white);
+  letter-spacing: 4px;
+  margin-bottom: 0.75rem;
+}
+.elements__promise {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 3px;
+  margin-bottom: 0.75rem;
+}
+.elements__motto {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 500;
+  font-style: italic;
+  color: #489FB4;
+}
+
+@media (max-width: 768px) {
+  .elements { padding: 4rem 0 3rem; }
+  .elements__title { font-size: 32px; }
+  .elements__grid { grid-template-columns: 1fr; gap: 2rem; }
+  .elements__card { padding: 1.5rem 1rem; }
+  .elements__name { font-size: 24px; }
+  .elements__promise { font-size: 24px; }
+  .elements__motto { font-size: 16px; }
+  .elements__number { font-size: 36px; }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .elements__grid { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .elements__image-wrap { max-width: 200px; }
+  .elements__title { font-size: 28px; }
+}
+</style>
