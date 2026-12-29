@@ -7,16 +7,13 @@
     <div class="shop__carousel" id="shop-carousel">
       <div class="shop__track" id="shop-track">
         <figure class="shop__slide">
-          <img src="/assets/solo-cans/rescue-side-1.png" alt="InTake Rescue Raspberry Aid" class="shop__image">
-          <img src="/assets/solo-cans/rescue-side-2.png" alt="InTake Rescue Raspberry Aid — back" class="shop__image">
+          <img src="/assets/products/intake-reflection-blueberry-ice-sport.jpg" alt="InTake Reflection — Blueberry Ice Sport Edition" class="shop__image shop__image--full">
         </figure>
         <figure class="shop__slide">
-          <img src="/assets/solo-cans/paris-side-1.png" alt="InTake Paris Apricot Elderflower" class="shop__image">
-          <img src="/assets/solo-cans/paris-side-2.png" alt="InTake Paris Apricot Elderflower — back" class="shop__image">
+          <img src="/assets/products/intake-rescue-raspberry-aid-white-label.jpg" alt="InTake Rescue Raspberry Aid — White Label" class="shop__image shop__image--full">
         </figure>
         <figure class="shop__slide">
-          <img src="/assets/solo-cans/sport-inverse-side-1.png" alt="InTake Sport Blueberry Ice" class="shop__image">
-          <img src="/assets/solo-cans/sport-inverse-side-2.png" alt="InTake Sport Blueberry Ice — back" class="shop__image">
+          <img src="/assets/products/intake-paris-apricot-elderflower-theme.jpg" alt="InTake Paris Apricot Elderflower — Theme" class="shop__image shop__image--full">
         </figure>
       </div>
       <button class="shop__arrow shop__arrow--prev" id="shop-prev" aria-label="Previous product">
@@ -34,9 +31,9 @@
   <div class="shop-caption-inner">
     <div class="shop-caption__bar">
       <div class="shop-caption__track" id="shop-caption-track">
-        <div class="shop-caption__slide">InTake Rescue Raspberry Aid</div>
-        <div class="shop-caption__slide">InTake Paris Apricot Elderflower</div>
-        <div class="shop-caption__slide">InTake Sport Blueberry Ice</div>
+        <div class="shop-caption__slide">InTake Reflection — Blueberry Ice Sport</div>
+        <div class="shop-caption__slide">InTake Rescue — Raspberry Aid</div>
+        <div class="shop-caption__slide">InTake Paris — Apricot Elderflower</div>
       </div>
     </div>
   </div>
@@ -152,6 +149,13 @@
   display: block;
   pointer-events: none;
 }
+.shop__image--full {
+  max-width: 90%;
+  height: auto;
+  max-height: 600px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
 /* Caption wrapper — independent layer above all sections */
 .shop-caption-wrapper {
   position: relative;
@@ -228,6 +232,7 @@
   .shop__container { min-height: auto; margin-top: 0; }
   .shop__carousel { width: 100%; }
   .shop__image { height: 350px; max-width: 46%; }
+  .shop__image--full { max-width: 85%; height: auto; max-height: 350px; }
   .shop-caption__slide { font-size: 28px; letter-spacing: 2px; }
   .shop-caption-inner { max-width: 90%; }
   .shop__arrow--prev { left: 5px; }

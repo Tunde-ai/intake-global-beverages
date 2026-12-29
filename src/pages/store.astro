@@ -25,11 +25,10 @@ import Footer from '../components/Footer.astro';
         <div class="store__card">
           <div class="store__card-glass">
             <div class="store__card-images">
-              <img src="/assets/solo-cans/rescue-side-1.png" alt="InTake Rescue Raspberry Aid — front" class="store__can">
-              <img src="/assets/solo-cans/rescue-side-2.png" alt="InTake Rescue Raspberry Aid — back" class="store__can">
+              <img src="/assets/products/intake-rescue-raspberry-aid-white-label.jpg" alt="InTake Rescue Raspberry Aid — White Label" class="store__can store__can--full">
             </div>
             <h2 class="store__product-name">InTake Rescue<br><span>Raspberry Aid</span></h2>
-            <p class="store__tagline">Hydration + Recovery</p>
+            <p class="store__tagline">White Label — Program Activation</p>
             <button class="store__btn" disabled>PRE-ORDER</button>
           </div>
         </div>
@@ -38,11 +37,10 @@ import Footer from '../components/Footer.astro';
         <div class="store__card">
           <div class="store__card-glass">
             <div class="store__card-images">
-              <img src="/assets/solo-cans/paris-side-1.png" alt="InTake Paris Apricot Elderflower — front" class="store__can">
-              <img src="/assets/solo-cans/paris-side-2.png" alt="InTake Paris Apricot Elderflower — back" class="store__can">
+              <img src="/assets/products/intake-paris-apricot-elderflower-theme.jpg" alt="InTake Paris Apricot Elderflower — Theme" class="store__can store__can--full">
             </div>
             <h2 class="store__product-name">InTake Paris<br><span>Apricot Elderflower</span></h2>
-            <p class="store__tagline">Elderflower + Apricot</p>
+            <p class="store__tagline">Theme — Declaration</p>
             <button class="store__btn" disabled>PRE-ORDER</button>
           </div>
         </div>
@@ -51,11 +49,10 @@ import Footer from '../components/Footer.astro';
         <div class="store__card">
           <div class="store__card-glass">
             <div class="store__card-images">
-              <img src="/assets/solo-cans/sport-inverse-side-1.png" alt="InTake Sport Blueberry Ice — front" class="store__can">
-              <img src="/assets/solo-cans/sport-inverse-side-2.png" alt="InTake Sport Blueberry Ice — back" class="store__can">
+              <img src="/assets/products/intake-reflection-blueberry-ice-sport.jpg" alt="InTake Reflection — Blueberry Ice Sport Edition" class="store__can store__can--full">
             </div>
-            <h2 class="store__product-name">InTake Sport<br><span>Blueberry Ice</span></h2>
-            <p class="store__tagline">Energy + Performance</p>
+            <h2 class="store__product-name">InTake Reflection<br><span>Blueberry Ice Sport</span></h2>
+            <p class="store__tagline">Signature Mirrored Can — Sport Edition</p>
             <button class="store__btn" disabled>PRE-ORDER</button>
           </div>
         </div>
@@ -199,6 +196,14 @@ import Footer from '../components/Footer.astro';
   width: auto;
   max-width: 45%;
   object-fit: contain;
+}
+.store__can--full {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 .store__product-name {
   font-family: var(--font-heading);
