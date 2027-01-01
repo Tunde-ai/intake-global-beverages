@@ -1,0 +1,28 @@
+<!-- ═══ Reflects 360° of Energy Banner ═══ -->
+<section class="reflects" id="reflects">
+  <img src="/assets/campaign/reflects-360-energy.png" alt="InTake Reflects 360° of Energy — Blueberry Ice Sport" class="reflects__img">
+</section>
+
+<style>
+.reflects {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  overflow: hidden;
+  margin-top: -100px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+.reflects__img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .reflects {
+    margin-top: -60px;
+  }
+}
+</style>
